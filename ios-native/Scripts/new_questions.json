@@ -1,0 +1,690 @@
+[
+ {
+  "id": 1001,
+  "approved": true,
+  "text": "Qual destes acontecimentos de Gênesis veio primeiro?",
+  "options": [
+   "O dilúvio",
+   "A torre de Babel",
+   "O chamado de Abrão",
+   "A destruição de Sodoma"
+  ],
+  "answer": 0,
+  "category": "chronology",
+  "difficulty": "easy",
+  "explanation": "O dilúvio está em Gênesis 7. A torre de Babel vem no capítulo 11, o chamado de Abrão no 12 e a destruição de Sodoma no 19.",
+  "reference": "Gênesis 7:6"
+ },
+ {
+  "id": 1002,
+  "approved": true,
+  "text": "Qual é a ordem destes patriarcas, do mais velho para o mais novo?",
+  "options": [
+   "Abraão, Isaque, Jacó e José",
+   "Isaque, Abraão, José e Jacó",
+   "Abraão, Jacó, Isaque e José",
+   "Jacó, Isaque, Abraão e José"
+  ],
+  "answer": 0,
+  "category": "chronology",
+  "difficulty": "easy",
+  "explanation": "Abraão foi pai de Isaque, Isaque foi pai de Jacó, e Jacó foi pai de José e de seus irmãos.",
+  "reference": "Mateus 1:2"
+ },
+ {
+  "id": 1003,
+  "approved": true,
+  "text": "Em que dia da criação Deus fez o ser humano?",
+  "options": [
+   "No sexto dia",
+   "No primeiro dia",
+   "No terceiro dia",
+   "No quinto dia"
+  ],
+  "answer": 0,
+  "category": "chronology",
+  "difficulty": "easy",
+  "explanation": "Deus criou o homem e a mulher no sexto dia, depois de todo o restante da criação.",
+  "reference": "Gênesis 1:31"
+ },
+ {
+  "id": 1004,
+  "approved": true,
+  "text": "Quantos anos tinha Abrão quando saiu de Harã para Canaã?",
+  "options": [
+   "75 anos",
+   "40 anos",
+   "60 anos",
+   "100 anos"
+  ],
+  "answer": 0,
+  "category": "chronology",
+  "difficulty": "medium",
+  "explanation": "Abrão tinha 75 anos quando partiu de Harã. Isaque só nasceu 25 anos depois.",
+  "reference": "Gênesis 12:4"
+ },
+ {
+  "id": 1005,
+  "approved": true,
+  "text": "Quantos anos tinha José quando se apresentou ao faraó?",
+  "options": [
+   "30 anos",
+   "17 anos",
+   "40 anos",
+   "50 anos"
+  ],
+  "answer": 0,
+  "category": "chronology",
+  "difficulty": "medium",
+  "explanation": "José tinha 30 anos quando se apresentou ao faraó e passou a governar o Egito.",
+  "reference": "Gênesis 41:46"
+ },
+ {
+  "id": 1006,
+  "approved": true,
+  "text": "Quantos anos os filhos de Israel habitaram no Egito, segundo Êxodo 12:40?",
+  "options": [
+   "430 anos",
+   "40 anos",
+   "70 anos",
+   "1000 anos"
+  ],
+  "answer": 0,
+  "category": "chronology",
+  "difficulty": "medium",
+  "explanation": "Êxodo 12:40 diz que o tempo que os filhos de Israel habitaram no Egito foi de 430 anos.",
+  "reference": "Êxodo 12:40"
+ },
+ {
+  "id": 1007,
+  "approved": true,
+  "text": "Quantos anos tinha Moisés quando falou ao faraó para libertar Israel?",
+  "options": [
+   "80 anos",
+   "30 anos",
+   "40 anos",
+   "60 anos"
+  ],
+  "answer": 0,
+  "category": "chronology",
+  "difficulty": "medium",
+  "explanation": "Moisés tinha 80 anos e Arão tinha 83 quando falaram ao faraó.",
+  "reference": "Êxodo 7:7"
+ },
+ {
+  "id": 1008,
+  "approved": true,
+  "text": "Com quantos anos Moisés morreu?",
+  "options": [
+   "120 anos",
+   "80 anos",
+   "100 anos",
+   "175 anos"
+  ],
+  "answer": 0,
+  "category": "chronology",
+  "difficulty": "medium",
+  "explanation": "Moisés morreu aos 120 anos, sem perder a vista nem o vigor.",
+  "reference": "Deuteronômio 34:7"
+ },
+ {
+  "id": 1009,
+  "approved": true,
+  "text": "O que aconteceu primeiro depois que Israel saiu do Egito?",
+  "options": [
+   "A travessia do Mar Vermelho",
+   "A entrega dos Dez Mandamentos",
+   "A construção do Tabernáculo",
+   "O envio dos doze espias a Canaã"
+  ],
+  "answer": 0,
+  "category": "chronology",
+  "difficulty": "easy",
+  "explanation": "Israel atravessou o Mar Vermelho logo depois de sair do Egito. O Sinai, o Tabernáculo e os espias vieram depois.",
+  "reference": "Êxodo 14:22"
+ },
+ {
+  "id": 1010,
+  "approved": true,
+  "text": "Qual livro da Bíblia começa contando o que aconteceu depois da morte de Josué?",
+  "options": [
+   "Juízes",
+   "Rute",
+   "Deuteronômio",
+   "1 Samuel"
+  ],
+  "answer": 0,
+  "category": "chronology",
+  "difficulty": "medium",
+  "explanation": "O primeiro versículo de Juízes já diz que a história se passa “depois da morte de Josué”.",
+  "reference": "Juízes 1:1"
+ },
+ {
+  "id": 1011,
+  "approved": true,
+  "text": "Em que época aconteceu a história de Rute?",
+  "options": [
+   "No tempo dos juízes",
+   "No reinado de Salomão",
+   "Durante o exílio na Babilônia",
+   "Durante a escravidão no Egito"
+  ],
+  "answer": 0,
+  "category": "chronology",
+  "difficulty": "medium",
+  "explanation": "O livro de Rute começa dizendo que a história se passou nos dias em que os juízes julgavam.",
+  "reference": "Rute 1:1"
+ },
+ {
+  "id": 1012,
+  "approved": true,
+  "text": "Quem governou Israel antes de o povo ter reis?",
+  "options": [
+   "Os juízes",
+   "Os governadores romanos",
+   "Os apóstolos",
+   "Os faraós"
+  ],
+  "answer": 0,
+  "category": "chronology",
+  "difficulty": "easy",
+  "explanation": "Segundo Atos 13:20, Deus deu juízes ao povo até o profeta Samuel. Depois disso, pediram um rei.",
+  "reference": "Atos 13:20"
+ },
+ {
+  "id": 1013,
+  "approved": true,
+  "text": "Em que ordem estes reis governaram Israel?",
+  "options": [
+   "Saul, Davi e Salomão",
+   "Davi, Saul e Salomão",
+   "Saul, Salomão e Davi",
+   "Salomão, Davi e Saul"
+  ],
+  "answer": 0,
+  "category": "chronology",
+  "difficulty": "easy",
+  "explanation": "Saul foi o primeiro rei, Davi veio depois dele, e Salomão se assentou no trono de Davi, seu pai.",
+  "reference": "Atos 13:21-22"
+ },
+ {
+  "id": 1014,
+  "approved": true,
+  "text": "Quantos anos tinha Davi quando começou a reinar?",
+  "options": [
+   "30 anos",
+   "17 anos",
+   "25 anos",
+   "40 anos"
+  ],
+  "answer": 0,
+  "category": "chronology",
+  "difficulty": "medium",
+  "explanation": "Davi começou a reinar aos 30 anos e reinou por 40 anos.",
+  "reference": "2 Samuel 5:4"
+ },
+ {
+  "id": 1015,
+  "approved": true,
+  "text": "Em que ano do reinado de Salomão começou a construção do Templo?",
+  "options": [
+   "No quarto ano",
+   "No primeiro ano",
+   "No sétimo ano",
+   "No vigésimo ano"
+  ],
+  "answer": 0,
+  "category": "chronology",
+  "difficulty": "hard",
+  "explanation": "Salomão começou a edificar a casa do Senhor no quarto ano do seu reinado.",
+  "reference": "1 Reis 6:1"
+ },
+ {
+  "id": 1016,
+  "approved": true,
+  "text": "Quantos anos levou a construção do Templo de Salomão?",
+  "options": [
+   "7 anos",
+   "3 anos",
+   "20 anos",
+   "46 anos"
+  ],
+  "answer": 0,
+  "category": "chronology",
+  "difficulty": "medium",
+  "explanation": "O fundamento foi posto no quarto ano de Salomão, e a obra terminou no décimo primeiro. A Bíblia conta sete anos.",
+  "reference": "1 Reis 6:38"
+ },
+ {
+  "id": 1017,
+  "approved": true,
+  "text": "Qual destes profetas viveu primeiro?",
+  "options": [
+   "Elias",
+   "Isaías",
+   "Jeremias",
+   "Malaquias"
+  ],
+  "answer": 0,
+  "category": "chronology",
+  "difficulty": "medium",
+  "explanation": "Elias profetizou no tempo do rei Acabe. Isaías, Jeremias e Malaquias vieram depois.",
+  "reference": "1 Reis 17:1"
+ },
+ {
+  "id": 1018,
+  "approved": true,
+  "text": "Depois que o reino se dividiu, qual dos dois caiu primeiro?",
+  "options": [
+   "Israel, conquistado pela Assíria",
+   "Judá, conquistado pela Babilônia",
+   "Israel, conquistado pela Babilônia",
+   "Judá, conquistado pela Assíria"
+  ],
+  "answer": 0,
+  "category": "chronology",
+  "difficulty": "hard",
+  "explanation": "A Assíria tomou Samaria e levou Israel cativo. Judá só caiu mais de cem anos depois, diante da Babilônia.",
+  "reference": "2 Reis 17:6"
+ },
+ {
+  "id": 1019,
+  "approved": true,
+  "text": "Em que ordem estes impérios dominaram a terra de Israel?",
+  "options": [
+   "Babilônia, Pérsia, Grécia e Roma",
+   "Pérsia, Babilônia, Roma e Grécia",
+   "Grécia, Babilônia, Pérsia e Roma",
+   "Roma, Grécia, Pérsia e Babilônia"
+  ],
+  "answer": 0,
+  "category": "chronology",
+  "difficulty": "hard",
+  "explanation": "A Babilônia caiu diante da Pérsia. Daniel 8 anuncia a Grécia depois da Pérsia, e Roma governava quando Jesus nasceu.",
+  "reference": "Daniel 8:20-21"
+ },
+ {
+  "id": 1020,
+  "approved": true,
+  "text": "O que os judeus reconstruíram primeiro quando voltaram do exílio?",
+  "options": [
+   "O altar",
+   "Os muros da cidade",
+   "Os alicerces do Templo",
+   "As portas da cidade"
+  ],
+  "answer": 0,
+  "category": "chronology",
+  "difficulty": "hard",
+  "explanation": "O altar foi levantado primeiro. Esdras 3:6 diz que os fundamentos do Templo ainda não estavam postos.",
+  "reference": "Esdras 3:2-3"
+ },
+ {
+  "id": 1021,
+  "approved": true,
+  "text": "Em que ordem estes líderes foram a Jerusalém depois do exílio?",
+  "options": [
+   "Zorobabel, Esdras e Neemias",
+   "Neemias, Esdras e Zorobabel",
+   "Esdras, Zorobabel e Neemias",
+   "Zorobabel, Neemias e Esdras"
+  ],
+  "answer": 0,
+  "category": "chronology",
+  "difficulty": "hard",
+  "explanation": "Zorobabel foi com o primeiro grupo. Esdras subiu no sétimo ano do rei Artaxerxes, e Neemias, no vigésimo.",
+  "reference": "Esdras 7:7"
+ },
+ {
+  "id": 1022,
+  "approved": true,
+  "text": "Quem era o imperador romano quando Jesus nasceu?",
+  "options": [
+   "César Augusto",
+   "Tibério César",
+   "Nero",
+   "Cláudio"
+  ],
+  "answer": 0,
+  "category": "chronology",
+  "difficulty": "medium",
+  "explanation": "Foi o decreto de César Augusto que levou José e Maria a Belém para o recenseamento.",
+  "reference": "Lucas 2:1"
+ },
+ {
+  "id": 1023,
+  "approved": true,
+  "text": "Em que mês da gravidez estava Isabel quando o anjo anunciou a Maria o nascimento de Jesus?",
+  "options": [
+   "No sexto mês",
+   "No primeiro mês",
+   "No terceiro mês",
+   "No nono mês"
+  ],
+  "answer": 0,
+  "category": "chronology",
+  "difficulty": "hard",
+  "explanation": "O anjo contou a Maria que Isabel já estava no sexto mês de gravidez.",
+  "reference": "Lucas 1:36"
+ },
+ {
+  "id": 1024,
+  "approved": true,
+  "text": "Com quantos anos, aproximadamente, Jesus começou o seu ministério?",
+  "options": [
+   "30 anos",
+   "12 anos",
+   "20 anos",
+   "40 anos"
+  ],
+  "answer": 0,
+  "category": "chronology",
+  "difficulty": "medium",
+  "explanation": "Lucas diz que Jesus tinha quase trinta anos quando começou.",
+  "reference": "Lucas 3:23"
+ },
+ {
+  "id": 1025,
+  "approved": true,
+  "text": "O que aconteceu logo depois do batismo de Jesus?",
+  "options": [
+   "Ele foi levado ao deserto",
+   "Ele entrou em Jerusalém montado num jumento",
+   "Ele foi transfigurado no monte",
+   "Ele ressuscitou Lázaro"
+  ],
+  "answer": 0,
+  "category": "chronology",
+  "difficulty": "medium",
+  "explanation": "Marcos diz que, logo depois do batismo, o Espírito levou Jesus para o deserto, onde ele foi tentado.",
+  "reference": "Marcos 1:12"
+ },
+ {
+  "id": 1026,
+  "approved": true,
+  "text": "Por quantos dias Jesus apareceu aos discípulos depois de ressuscitar?",
+  "options": [
+   "40 dias",
+   "3 dias",
+   "7 dias",
+   "50 dias"
+  ],
+  "answer": 0,
+  "category": "chronology",
+  "difficulty": "medium",
+  "explanation": "Jesus foi visto pelos discípulos por quarenta dias, antes de subir ao céu.",
+  "reference": "Atos 1:3"
+ },
+ {
+  "id": 1027,
+  "approved": true,
+  "text": "Em que ordem estes acontecimentos ocorreram?",
+  "options": [
+   "Crucificação, ressurreição, ascensão e Pentecostes",
+   "Ressurreição, crucificação, Pentecostes e ascensão",
+   "Crucificação, ascensão, ressurreição e Pentecostes",
+   "Pentecostes, crucificação, ressurreição e ascensão"
+  ],
+  "answer": 0,
+  "category": "chronology",
+  "difficulty": "easy",
+  "explanation": "Jesus foi crucificado, ressuscitou no terceiro dia e subiu ao céu. No dia de Pentecostes, o Espírito Santo desceu sobre os discípulos.",
+  "reference": "Atos 2:1"
+ },
+ {
+  "id": 1028,
+  "approved": true,
+  "text": "Qual destes acontecimentos do livro de Atos veio primeiro?",
+  "options": [
+   "A morte de Estêvão",
+   "A conversão de Saulo",
+   "A visita de Pedro a Cornélio",
+   "A primeira viagem missionária de Paulo"
+  ],
+  "answer": 0,
+  "category": "chronology",
+  "difficulty": "hard",
+  "explanation": "Estêvão morre em Atos 7. A conversão de Saulo está no capítulo 9, a visita a Cornélio no 10 e a primeira viagem no 13.",
+  "reference": "Atos 7:59"
+ },
+ {
+  "id": 1029,
+  "approved": true,
+  "text": "Em qual cidade Jesus foi criado?",
+  "options": [
+   "Nazaré",
+   "Belém",
+   "Jerusalém",
+   "Jericó"
+  ],
+  "answer": 0,
+  "category": "geography",
+  "difficulty": "easy",
+  "explanation": "Jesus nasceu em Belém, mas foi criado em Nazaré, na Galileia.",
+  "reference": "Lucas 4:16"
+ },
+ {
+  "id": 1030,
+  "approved": true,
+  "text": "De qual cidade Abrão saiu com seu pai Terá?",
+  "options": [
+   "Ur dos caldeus",
+   "Nínive",
+   "Damasco",
+   "Siquém"
+  ],
+  "answer": 0,
+  "category": "geography",
+  "difficulty": "medium",
+  "explanation": "Terá saiu de Ur dos caldeus com Abrão, Sarai e Ló, e eles moraram em Harã.",
+  "reference": "Gênesis 11:31"
+ },
+ {
+  "id": 1031,
+  "approved": true,
+  "text": "Qual destes rios é citado na descrição do jardim do Éden?",
+  "options": [
+   "Eufrates",
+   "Jordão",
+   "Jaboque",
+   "Quisom"
+  ],
+  "answer": 0,
+  "category": "geography",
+  "difficulty": "medium",
+  "explanation": "Gênesis 2 cita quatro rios: Pisom, Giom, Tigre e Eufrates.",
+  "reference": "Gênesis 2:14"
+ },
+ {
+  "id": 1032,
+  "approved": true,
+  "text": "Em qual vale estava o exército de Israel quando Davi venceu Golias?",
+  "options": [
+   "Vale do Carvalho",
+   "Vale de Josafá",
+   "Vale de Acor",
+   "Vale de Hinom"
+  ],
+  "answer": 0,
+  "category": "geography",
+  "difficulty": "hard",
+  "explanation": "Saul e os homens de Israel acamparam no vale do Carvalho, também chamado vale de Elá.",
+  "reference": "1 Samuel 17:2"
+ },
+ {
+  "id": 1033,
+  "approved": true,
+  "text": "De onde veio o cedro usado no Templo de Salomão?",
+  "options": [
+   "Do Líbano",
+   "Do Egito",
+   "De Moabe",
+   "De Edom"
+  ],
+  "answer": 0,
+  "category": "geography",
+  "difficulty": "medium",
+  "explanation": "Salomão pediu a Hirão, rei de Tiro, que mandasse cortar cedros do Líbano.",
+  "reference": "1 Reis 5:6"
+ },
+ {
+  "id": 1034,
+  "approved": true,
+  "text": "Em qual rio Naamã mergulhou sete vezes?",
+  "options": [
+   "Rio Jordão",
+   "Rio Nilo",
+   "Rio Eufrates",
+   "Rio Tigre"
+  ],
+  "answer": 0,
+  "category": "geography",
+  "difficulty": "medium",
+  "explanation": "Naamã mergulhou sete vezes no Jordão, como Eliseu mandou, e ficou purificado da lepra.",
+  "reference": "2 Reis 5:14"
+ },
+ {
+  "id": 1035,
+  "approved": true,
+  "text": "Para onde Jonas tentou fugir em vez de obedecer a Deus?",
+  "options": [
+   "Társis",
+   "Tiro",
+   "Atenas",
+   "Damasco"
+  ],
+  "answer": 0,
+  "category": "geography",
+  "difficulty": "medium",
+  "explanation": "Jonas desceu a Jope e embarcou num navio que ia para Társis.",
+  "reference": "Jonas 1:3"
+ },
+ {
+  "id": 1036,
+  "approved": true,
+  "text": "Em qual terra vivia Jó?",
+  "options": [
+   "Uz",
+   "Gósen",
+   "Midiã",
+   "Canaã"
+  ],
+  "answer": 0,
+  "category": "geography",
+  "difficulty": "hard",
+  "explanation": "O livro começa assim: “Havia um homem na terra de Uz, cujo nome era Jó”.",
+  "reference": "Jó 1:1"
+ },
+ {
+  "id": 1037,
+  "approved": true,
+  "text": "Em qual cidade ficava a fortaleza onde moravam Ester e Mardoqueu?",
+  "options": [
+   "Susã",
+   "Babilônia",
+   "Jerusalém",
+   "Nínive"
+  ],
+  "answer": 0,
+  "category": "geography",
+  "difficulty": "medium",
+  "explanation": "Mardoqueu vivia na fortaleza de Susã, onde ficava o trono do rei Assuero.",
+  "reference": "Ester 2:5"
+ },
+ {
+  "id": 1038,
+  "approved": true,
+  "text": "Qual mar a Bíblia liga ao vale de Sidim, na região de Sodoma e Gomorra?",
+  "options": [
+   "Mar Salgado (Mar Morto)",
+   "Mar da Galileia",
+   "Mar Vermelho",
+   "Mar Mediterrâneo"
+  ],
+  "answer": 0,
+  "category": "geography",
+  "difficulty": "hard",
+  "explanation": "Gênesis 14:3 diz que o vale de Sidim é o Mar Salgado, hoje conhecido como Mar Morto.",
+  "reference": "Gênesis 14:3"
+ },
+ {
+  "id": 1039,
+  "approved": true,
+  "text": "Para qual país José levou Maria e o menino Jesus para escapar de Herodes?",
+  "options": [
+   "Egito",
+   "Síria",
+   "Pérsia",
+   "Grécia"
+  ],
+  "answer": 0,
+  "category": "geography",
+  "difficulty": "easy",
+  "explanation": "Avisado por um anjo em sonho, José fugiu de noite com o menino e sua mãe para o Egito.",
+  "reference": "Mateus 2:14"
+ },
+ {
+  "id": 1040,
+  "approved": true,
+  "text": "Em qual cidade de Samaria ficava o poço de Jacó?",
+  "options": [
+   "Sicar",
+   "Betel",
+   "Cesareia",
+   "Jope"
+  ],
+  "answer": 0,
+  "category": "geography",
+  "difficulty": "medium",
+  "explanation": "Foi em Sicar, junto ao poço de Jacó, que Jesus conversou com a mulher samaritana.",
+  "reference": "João 4:5-6"
+ },
+ {
+  "id": 1041,
+  "approved": true,
+  "text": "Em qual aldeia moravam Marta, Maria e Lázaro?",
+  "options": [
+   "Betânia",
+   "Emaús",
+   "Caná",
+   "Naim"
+  ],
+  "answer": 0,
+  "category": "geography",
+  "difficulty": "medium",
+  "explanation": "João conta que Lázaro era de Betânia, aldeia de Maria e de sua irmã Marta.",
+  "reference": "João 11:1"
+ },
+ {
+  "id": 1042,
+  "approved": true,
+  "text": "Para qual aldeia iam os dois discípulos que caminharam com Jesus ressuscitado?",
+  "options": [
+   "Emaús",
+   "Betânia",
+   "Betfagé",
+   "Naim"
+  ],
+  "answer": 0,
+  "category": "geography",
+  "difficulty": "medium",
+  "explanation": "Emaús ficava a sessenta estádios de Jerusalém, cerca de onze quilômetros.",
+  "reference": "Lucas 24:13"
+ },
+ {
+  "id": 1043,
+  "approved": true,
+  "text": "Em qual região ficava a cidade de Filipos, visitada por Paulo?",
+  "options": [
+   "Macedônia",
+   "Galácia",
+   "Judeia",
+   "Egito"
+  ],
+  "answer": 0,
+  "category": "geography",
+  "difficulty": "hard",
+  "explanation": "Atos descreve Filipos como a primeira cidade daquela parte da Macedônia e colônia romana.",
+  "reference": "Atos 16:12"
+ }
+]

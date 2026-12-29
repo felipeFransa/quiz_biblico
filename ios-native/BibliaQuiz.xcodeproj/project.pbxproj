@@ -1,0 +1,480 @@
+// !$*UTF8*$!
+{
+	archiveVersion = 1;
+	classes = {
+	};
+	objectVersion = 77;
+	objects = {
+
+/* Begin PBXBuildFile section */
+		1F8FB1656AC6B5E8E089D17A /* QuickReplies.swift in Sources */ = {isa = PBXBuildFile; fileRef = 54BF0D54D6DC99D9C5FE8B48 /* QuickReplies.swift */; };
+		26D06C15A981EC0F5347AB65 /* levelup.wav in Resources */ = {isa = PBXBuildFile; fileRef = ADADBAA3655715B86EFC44B3 /* levelup.wav */; };
+		2894DFD971CB04C3DB2B6650 /* Shared.swift in Sources */ = {isa = PBXBuildFile; fileRef = DB5D1D66F87C2F5564F6BEB9 /* Shared.swift */; };
+		29130F150820C387B0A6C838 /* QuizCore in Frameworks */ = {isa = PBXBuildFile; productRef = 7C980472A74E67CF7348D116 /* QuizCore */; };
+		3CF5D14D82CE1E1D91878DD6 /* incorrect.wav in Resources */ = {isa = PBXBuildFile; fileRef = 48A77F61C52048BCD2D42326 /* incorrect.wav */; };
+		4D87937A20609D3A88EA6187 /* Emblem.swift in Sources */ = {isa = PBXBuildFile; fileRef = 936AFBC4CC63B78DA68C2673 /* Emblem.swift */; };
+		4DB186FA4FB460E622A1796A /* MessageRow.swift in Sources */ = {isa = PBXBuildFile; fileRef = 9A984D28FF5E841EE6D3724B /* MessageRow.swift */; };
+		58ED338F0E3D2EC6519F13B3 /* BibleScreen.swift in Sources */ = {isa = PBXBuildFile; fileRef = 21FA0A571DB010DFC2C04BC9 /* BibleScreen.swift */; };
+		783688750DDF209F990763C4 /* Assets.xcassets in Resources */ = {isa = PBXBuildFile; fileRef = DDB4050B949D87721B4FF59A /* Assets.xcassets */; };
+		78C015E54B4A9AECF7925DD6 /* SoundPlayer.swift in Sources */ = {isa = PBXBuildFile; fileRef = 3409B235980ABF68DEED1E9F /* SoundPlayer.swift */; };
+		8C689FCE1855A3BB3A428AF1 /* AchievementsScreen.swift in Sources */ = {isa = PBXBuildFile; fileRef = 8F6F5EAFAC53CEE88967B9A5 /* AchievementsScreen.swift */; };
+		8C960C2F1C1E6F8B30D77414 /* Preferences.swift in Sources */ = {isa = PBXBuildFile; fileRef = 72AC688CD185AD9BAF965900 /* Preferences.swift */; };
+		8E17380C830EEDF65B51E87A /* correct.wav in Resources */ = {isa = PBXBuildFile; fileRef = D9C5E9533F188DE5236B88B3 /* correct.wav */; };
+		93BA319EC12F5DAF47894E73 /* AppModel.swift in Sources */ = {isa = PBXBuildFile; fileRef = A970E5DA4319E894CD12E0E3 /* AppModel.swift */; };
+		AFA417CCF0D212D453E441B1 /* SettingsScreen.swift in Sources */ = {isa = PBXBuildFile; fileRef = 24C5F51E819E890B6A6678D3 /* SettingsScreen.swift */; };
+		B172F4E37F9E1E5688ADFB78 /* ChatScreen.swift in Sources */ = {isa = PBXBuildFile; fileRef = 309A8A583038AC9FBD7D1275 /* ChatScreen.swift */; };
+		B6273C8E233D2F6A8E64D54F /* BibliaQuizApp.swift in Sources */ = {isa = PBXBuildFile; fileRef = FC0C0BACF7DFF2D42B5805AE /* BibliaQuizApp.swift */; };
+		B7BA62ED201234C52489E7EE /* FlowLayout.swift in Sources */ = {isa = PBXBuildFile; fileRef = 94C1DFEEAFF0DF149F682758 /* FlowLayout.swift */; };
+		C1E6190814049BB7E390320B /* RootView.swift in Sources */ = {isa = PBXBuildFile; fileRef = E1AA83C153B7833281B73A89 /* RootView.swift */; };
+		D3E6039D39B8688A4AADE26E /* HistoryScreen.swift in Sources */ = {isa = PBXBuildFile; fileRef = C305B3316260FCDE0343DD21 /* HistoryScreen.swift */; };
+/* End PBXBuildFile section */
+
+/* Begin PBXFileReference section */
+		21FA0A571DB010DFC2C04BC9 /* BibleScreen.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = BibleScreen.swift; sourceTree = "<group>"; };
+		24C5F51E819E890B6A6678D3 /* SettingsScreen.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = SettingsScreen.swift; sourceTree = "<group>"; };
+		309A8A583038AC9FBD7D1275 /* ChatScreen.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = ChatScreen.swift; sourceTree = "<group>"; };
+		3409B235980ABF68DEED1E9F /* SoundPlayer.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = SoundPlayer.swift; sourceTree = "<group>"; };
+		3D5AC2ACEB9ABE0A379B328E /* QuizCore */ = {isa = PBXFileReference; lastKnownFileType = folder; name = QuizCore; path = QuizCore; sourceTree = SOURCE_ROOT; };
+		47FFECCDD31EE8FBF8F33EB4 /* BibliaQuiz.app */ = {isa = PBXFileReference; includeInIndex = 0; lastKnownFileType = wrapper.application; path = BibliaQuiz.app; sourceTree = BUILT_PRODUCTS_DIR; };
+		48A77F61C52048BCD2D42326 /* incorrect.wav */ = {isa = PBXFileReference; lastKnownFileType = audio.wav; path = incorrect.wav; sourceTree = "<group>"; };
+		54BF0D54D6DC99D9C5FE8B48 /* QuickReplies.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = QuickReplies.swift; sourceTree = "<group>"; };
+		72AC688CD185AD9BAF965900 /* Preferences.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = Preferences.swift; sourceTree = "<group>"; };
+		8F6F5EAFAC53CEE88967B9A5 /* AchievementsScreen.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = AchievementsScreen.swift; sourceTree = "<group>"; };
+		936AFBC4CC63B78DA68C2673 /* Emblem.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = Emblem.swift; sourceTree = "<group>"; };
+		94C1DFEEAFF0DF149F682758 /* FlowLayout.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = FlowLayout.swift; sourceTree = "<group>"; };
+		9A984D28FF5E841EE6D3724B /* MessageRow.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = MessageRow.swift; sourceTree = "<group>"; };
+		A970E5DA4319E894CD12E0E3 /* AppModel.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = AppModel.swift; sourceTree = "<group>"; };
+		ADADBAA3655715B86EFC44B3 /* levelup.wav */ = {isa = PBXFileReference; lastKnownFileType = audio.wav; path = levelup.wav; sourceTree = "<group>"; };
+		C305B3316260FCDE0343DD21 /* HistoryScreen.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = HistoryScreen.swift; sourceTree = "<group>"; };
+		D9C5E9533F188DE5236B88B3 /* correct.wav */ = {isa = PBXFileReference; lastKnownFileType = audio.wav; path = correct.wav; sourceTree = "<group>"; };
+		DB5D1D66F87C2F5564F6BEB9 /* Shared.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = Shared.swift; sourceTree = "<group>"; };
+		DDB4050B949D87721B4FF59A /* Assets.xcassets */ = {isa = PBXFileReference; lastKnownFileType = folder.assetcatalog; path = Assets.xcassets; sourceTree = "<group>"; };
+		E1AA83C153B7833281B73A89 /* RootView.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = RootView.swift; sourceTree = "<group>"; };
+		FC0C0BACF7DFF2D42B5805AE /* BibliaQuizApp.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = BibliaQuizApp.swift; sourceTree = "<group>"; };
+/* End PBXFileReference section */
+
+/* Begin PBXFrameworksBuildPhase section */
+		364EC2EF3B34EB8890F91F0C /* Frameworks */ = {
+			isa = PBXFrameworksBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+				29130F150820C387B0A6C838 /* QuizCore in Frameworks */,
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+		};
+/* End PBXFrameworksBuildPhase section */
+
+/* Begin PBXGroup section */
+		0E0DFCABA34D8682B0EE53E3 = {
+			isa = PBXGroup;
+			children = (
+				274C6A86D0BF7790D4468C26 /* BibliaQuiz */,
+				F8EF73FB7A0A4E59D669329D /* Packages */,
+				7196247BF53C6C539BF61AF5 /* Products */,
+			);
+			sourceTree = "<group>";
+		};
+		212521EE1761EFDCC98FAF3D /* App */ = {
+			isa = PBXGroup;
+			children = (
+				A970E5DA4319E894CD12E0E3 /* AppModel.swift */,
+				FC0C0BACF7DFF2D42B5805AE /* BibliaQuizApp.swift */,
+				936AFBC4CC63B78DA68C2673 /* Emblem.swift */,
+				72AC688CD185AD9BAF965900 /* Preferences.swift */,
+				E1AA83C153B7833281B73A89 /* RootView.swift */,
+				3409B235980ABF68DEED1E9F /* SoundPlayer.swift */,
+			);
+			path = App;
+			sourceTree = "<group>";
+		};
+		274C6A86D0BF7790D4468C26 /* BibliaQuiz */ = {
+			isa = PBXGroup;
+			children = (
+				212521EE1761EFDCC98FAF3D /* App */,
+				51B1EACF8F9A9457DA7C74FC /* Bible */,
+				3D4F060E01C5D7FF6C93CE42 /* Chat */,
+				D2FB1474AEC714996149AB69 /* Resources */,
+				C9CDFE6920F2181CE22EF6E5 /* Screens */,
+			);
+			path = BibliaQuiz;
+			sourceTree = "<group>";
+		};
+		3D4F060E01C5D7FF6C93CE42 /* Chat */ = {
+			isa = PBXGroup;
+			children = (
+				309A8A583038AC9FBD7D1275 /* ChatScreen.swift */,
+				94C1DFEEAFF0DF149F682758 /* FlowLayout.swift */,
+				9A984D28FF5E841EE6D3724B /* MessageRow.swift */,
+				54BF0D54D6DC99D9C5FE8B48 /* QuickReplies.swift */,
+			);
+			path = Chat;
+			sourceTree = "<group>";
+		};
+		51B1EACF8F9A9457DA7C74FC /* Bible */ = {
+			isa = PBXGroup;
+			children = (
+				21FA0A571DB010DFC2C04BC9 /* BibleScreen.swift */,
+			);
+			path = Bible;
+			sourceTree = "<group>";
+		};
+		7196247BF53C6C539BF61AF5 /* Products */ = {
+			isa = PBXGroup;
+			children = (
+				47FFECCDD31EE8FBF8F33EB4 /* BibliaQuiz.app */,
+			);
+			name = Products;
+			sourceTree = "<group>";
+		};
+		A4FE3E81322531CFEAEF1329 /* Sounds */ = {
+			isa = PBXGroup;
+			children = (
+				D9C5E9533F188DE5236B88B3 /* correct.wav */,
+				48A77F61C52048BCD2D42326 /* incorrect.wav */,
+				ADADBAA3655715B86EFC44B3 /* levelup.wav */,
+			);
+			path = Sounds;
+			sourceTree = "<group>";
+		};
+		C9CDFE6920F2181CE22EF6E5 /* Screens */ = {
+			isa = PBXGroup;
+			children = (
+				8F6F5EAFAC53CEE88967B9A5 /* AchievementsScreen.swift */,
+				C305B3316260FCDE0343DD21 /* HistoryScreen.swift */,
+				24C5F51E819E890B6A6678D3 /* SettingsScreen.swift */,
+				DB5D1D66F87C2F5564F6BEB9 /* Shared.swift */,
+			);
+			path = Screens;
+			sourceTree = "<group>";
+		};
+		D2FB1474AEC714996149AB69 /* Resources */ = {
+			isa = PBXGroup;
+			children = (
+				DDB4050B949D87721B4FF59A /* Assets.xcassets */,
+				A4FE3E81322531CFEAEF1329 /* Sounds */,
+			);
+			path = Resources;
+			sourceTree = "<group>";
+		};
+		F8EF73FB7A0A4E59D669329D /* Packages */ = {
+			isa = PBXGroup;
+			children = (
+				3D5AC2ACEB9ABE0A379B328E /* QuizCore */,
+			);
+			name = Packages;
+			sourceTree = "<group>";
+		};
+/* End PBXGroup section */
+
+/* Begin PBXNativeTarget section */
+		872678132FF0944CEC6D60FA /* BibliaQuiz */ = {
+			isa = PBXNativeTarget;
+			buildConfigurationList = 646FEEE5BDD039AA9E880B87 /* Build configuration list for PBXNativeTarget "BibliaQuiz" */;
+			buildPhases = (
+				BD44590A48A47312455739ED /* Sources */,
+				3E0D81782A95E753FDB6A3CB /* Resources */,
+				364EC2EF3B34EB8890F91F0C /* Frameworks */,
+			);
+			buildRules = (
+			);
+			dependencies = (
+			);
+			name = BibliaQuiz;
+			packageProductDependencies = (
+				7C980472A74E67CF7348D116 /* QuizCore */,
+			);
+			productName = BibliaQuiz;
+			productReference = 47FFECCDD31EE8FBF8F33EB4 /* BibliaQuiz.app */;
+			productType = "com.apple.product-type.application";
+		};
+/* End PBXNativeTarget section */
+
+/* Begin PBXProject section */
+		BEEAC6D18D1699BD10363B45 /* Project object */ = {
+			isa = PBXProject;
+			attributes = {
+				BuildIndependentTargetsInParallel = YES;
+				LastUpgradeCheck = 1430;
+				TargetAttributes = {
+					872678132FF0944CEC6D60FA = {
+						DevelopmentTeam = 9QZMF8DXY5;
+						ProvisioningStyle = Automatic;
+					};
+				};
+			};
+			buildConfigurationList = D4CF4358B8A5BFD9513A1AB6 /* Build configuration list for PBXProject "BibliaQuiz" */;
+			developmentRegion = "pt-BR";
+			hasScannedForEncodings = 0;
+			knownRegions = (
+				Base,
+				"pt-BR",
+			);
+			mainGroup = 0E0DFCABA34D8682B0EE53E3;
+			minimizedProjectReferenceProxies = 1;
+			packageReferences = (
+				A226AC35A9158757E531B49F /* XCLocalSwiftPackageReference "QuizCore" */,
+			);
+			preferredProjectObjectVersion = 77;
+			productRefGroup = 7196247BF53C6C539BF61AF5 /* Products */;
+			projectDirPath = "";
+			projectRoot = "";
+			targets = (
+				872678132FF0944CEC6D60FA /* BibliaQuiz */,
+			);
+		};
+/* End PBXProject section */
+
+/* Begin PBXResourcesBuildPhase section */
+		3E0D81782A95E753FDB6A3CB /* Resources */ = {
+			isa = PBXResourcesBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+				783688750DDF209F990763C4 /* Assets.xcassets in Resources */,
+				8E17380C830EEDF65B51E87A /* correct.wav in Resources */,
+				3CF5D14D82CE1E1D91878DD6 /* incorrect.wav in Resources */,
+				26D06C15A981EC0F5347AB65 /* levelup.wav in Resources */,
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+		};
+/* End PBXResourcesBuildPhase section */
+
+/* Begin PBXSourcesBuildPhase section */
+		BD44590A48A47312455739ED /* Sources */ = {
+			isa = PBXSourcesBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+				8C689FCE1855A3BB3A428AF1 /* AchievementsScreen.swift in Sources */,
+				93BA319EC12F5DAF47894E73 /* AppModel.swift in Sources */,
+				58ED338F0E3D2EC6519F13B3 /* BibleScreen.swift in Sources */,
+				B6273C8E233D2F6A8E64D54F /* BibliaQuizApp.swift in Sources */,
+				B172F4E37F9E1E5688ADFB78 /* ChatScreen.swift in Sources */,
+				4D87937A20609D3A88EA6187 /* Emblem.swift in Sources */,
+				B7BA62ED201234C52489E7EE /* FlowLayout.swift in Sources */,
+				D3E6039D39B8688A4AADE26E /* HistoryScreen.swift in Sources */,
+				4DB186FA4FB460E622A1796A /* MessageRow.swift in Sources */,
+				8C960C2F1C1E6F8B30D77414 /* Preferences.swift in Sources */,
+				1F8FB1656AC6B5E8E089D17A /* QuickReplies.swift in Sources */,
+				C1E6190814049BB7E390320B /* RootView.swift in Sources */,
+				AFA417CCF0D212D453E441B1 /* SettingsScreen.swift in Sources */,
+				2894DFD971CB04C3DB2B6650 /* Shared.swift in Sources */,
+				78C015E54B4A9AECF7925DD6 /* SoundPlayer.swift in Sources */,
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+		};
+/* End PBXSourcesBuildPhase section */
+
+/* Begin XCBuildConfiguration section */
+		253A450A0E350A23AB8E0BA5 /* Release */ = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				ALWAYS_SEARCH_USER_PATHS = NO;
+				CLANG_ANALYZER_NONNULL = YES;
+				CLANG_ANALYZER_NUMBER_OBJECT_CONVERSION = YES_AGGRESSIVE;
+				CLANG_CXX_LANGUAGE_STANDARD = "gnu++14";
+				CLANG_CXX_LIBRARY = "libc++";
+				CLANG_ENABLE_MODULES = YES;
+				CLANG_ENABLE_OBJC_ARC = YES;
+				CLANG_ENABLE_OBJC_WEAK = YES;
+				CLANG_WARN_BLOCK_CAPTURE_AUTORELEASING = YES;
+				CLANG_WARN_BOOL_CONVERSION = YES;
+				CLANG_WARN_COMMA = YES;
+				CLANG_WARN_CONSTANT_CONVERSION = YES;
+				CLANG_WARN_DEPRECATED_OBJC_IMPLEMENTATIONS = YES;
+				CLANG_WARN_DIRECT_OBJC_ISA_USAGE = YES_ERROR;
+				CLANG_WARN_DOCUMENTATION_COMMENTS = YES;
+				CLANG_WARN_EMPTY_BODY = YES;
+				CLANG_WARN_ENUM_CONVERSION = YES;
+				CLANG_WARN_INFINITE_RECURSION = YES;
+				CLANG_WARN_INT_CONVERSION = YES;
+				CLANG_WARN_NON_LITERAL_NULL_CONVERSION = YES;
+				CLANG_WARN_OBJC_IMPLICIT_RETAIN_SELF = YES;
+				CLANG_WARN_OBJC_LITERAL_CONVERSION = YES;
+				CLANG_WARN_OBJC_ROOT_CLASS = YES_ERROR;
+				CLANG_WARN_QUOTED_INCLUDE_IN_FRAMEWORK_HEADER = YES;
+				CLANG_WARN_RANGE_LOOP_ANALYSIS = YES;
+				CLANG_WARN_STRICT_PROTOTYPES = YES;
+				CLANG_WARN_SUSPICIOUS_MOVE = YES;
+				CLANG_WARN_UNGUARDED_AVAILABILITY = YES_AGGRESSIVE;
+				CLANG_WARN_UNREACHABLE_CODE = YES;
+				CLANG_WARN__DUPLICATE_METHOD_MATCH = YES;
+				COPY_PHASE_STRIP = NO;
+				DEBUG_INFORMATION_FORMAT = "dwarf-with-dsym";
+				DEVELOPMENT_TEAM = 9QZMF8DXY5;
+				ENABLE_NS_ASSERTIONS = NO;
+				ENABLE_STRICT_OBJC_MSGSEND = YES;
+				GCC_C_LANGUAGE_STANDARD = gnu11;
+				GCC_NO_COMMON_BLOCKS = YES;
+				GCC_WARN_64_TO_32_BIT_CONVERSION = YES;
+				GCC_WARN_ABOUT_RETURN_TYPE = YES_ERROR;
+				GCC_WARN_UNDECLARED_SELECTOR = YES;
+				GCC_WARN_UNINITIALIZED_AUTOS = YES_AGGRESSIVE;
+				GCC_WARN_UNUSED_FUNCTION = YES;
+				GCC_WARN_UNUSED_VARIABLE = YES;
+				IPHONEOS_DEPLOYMENT_TARGET = 26.0;
+				MTL_ENABLE_DEBUG_INFO = NO;
+				MTL_FAST_MATH = YES;
+				PRODUCT_NAME = "$(TARGET_NAME)";
+				SDKROOT = iphoneos;
+				SWIFT_COMPILATION_MODE = wholemodule;
+				SWIFT_DEFAULT_ACTOR_ISOLATION = MainActor;
+				SWIFT_OPTIMIZATION_LEVEL = "-O";
+				SWIFT_VERSION = 6.0;
+			};
+			name = Release;
+		};
+		3ED93B8D16E423994136283B /* Release */ = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				ASSETCATALOG_COMPILER_APPICON_NAME = AppIcon;
+				ASSETCATALOG_COMPILER_GLOBAL_ACCENT_COLOR_NAME = AccentColor;
+				CODE_SIGN_IDENTITY = "iPhone Developer";
+				CODE_SIGN_STYLE = Automatic;
+				CURRENT_PROJECT_VERSION = 1;
+				GENERATE_INFOPLIST_FILE = YES;
+				INFOPLIST_KEY_CFBundleDisplayName = "Bíblia Quiz";
+				INFOPLIST_KEY_ITSAppUsesNonExemptEncryption = NO;
+				INFOPLIST_KEY_LSApplicationCategoryType = "public.app-category.trivia-games";
+				INFOPLIST_KEY_UIApplicationSceneManifest_Generation = YES;
+				INFOPLIST_KEY_UILaunchScreen_Generation = YES;
+				INFOPLIST_KEY_UISupportedInterfaceOrientations = UIInterfaceOrientationPortrait;
+				LD_RUNPATH_SEARCH_PATHS = (
+					"$(inherited)",
+					"@executable_path/Frameworks",
+				);
+				MARKETING_VERSION = 1.0.0;
+				PRODUCT_BUNDLE_IDENTIFIER = com.felipefranca.bibliaquiz;
+				SDKROOT = iphoneos;
+				TARGETED_DEVICE_FAMILY = 1;
+			};
+			name = Release;
+		};
+		A45DF2C3BD2CD5E89022D845 /* Debug */ = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				ALWAYS_SEARCH_USER_PATHS = NO;
+				CLANG_ANALYZER_NONNULL = YES;
+				CLANG_ANALYZER_NUMBER_OBJECT_CONVERSION = YES_AGGRESSIVE;
+				CLANG_CXX_LANGUAGE_STANDARD = "gnu++14";
+				CLANG_CXX_LIBRARY = "libc++";
+				CLANG_ENABLE_MODULES = YES;
+				CLANG_ENABLE_OBJC_ARC = YES;
+				CLANG_ENABLE_OBJC_WEAK = YES;
+				CLANG_WARN_BLOCK_CAPTURE_AUTORELEASING = YES;
+				CLANG_WARN_BOOL_CONVERSION = YES;
+				CLANG_WARN_COMMA = YES;
+				CLANG_WARN_CONSTANT_CONVERSION = YES;
+				CLANG_WARN_DEPRECATED_OBJC_IMPLEMENTATIONS = YES;
+				CLANG_WARN_DIRECT_OBJC_ISA_USAGE = YES_ERROR;
+				CLANG_WARN_DOCUMENTATION_COMMENTS = YES;
+				CLANG_WARN_EMPTY_BODY = YES;
+				CLANG_WARN_ENUM_CONVERSION = YES;
+				CLANG_WARN_INFINITE_RECURSION = YES;
+				CLANG_WARN_INT_CONVERSION = YES;
+				CLANG_WARN_NON_LITERAL_NULL_CONVERSION = YES;
+				CLANG_WARN_OBJC_IMPLICIT_RETAIN_SELF = YES;
+				CLANG_WARN_OBJC_LITERAL_CONVERSION = YES;
+				CLANG_WARN_OBJC_ROOT_CLASS = YES_ERROR;
+				CLANG_WARN_QUOTED_INCLUDE_IN_FRAMEWORK_HEADER = YES;
+				CLANG_WARN_RANGE_LOOP_ANALYSIS = YES;
+				CLANG_WARN_STRICT_PROTOTYPES = YES;
+				CLANG_WARN_SUSPICIOUS_MOVE = YES;
+				CLANG_WARN_UNGUARDED_AVAILABILITY = YES_AGGRESSIVE;
+				CLANG_WARN_UNREACHABLE_CODE = YES;
+				CLANG_WARN__DUPLICATE_METHOD_MATCH = YES;
+				COPY_PHASE_STRIP = NO;
+				DEBUG_INFORMATION_FORMAT = dwarf;
+				DEVELOPMENT_TEAM = 9QZMF8DXY5;
+				ENABLE_STRICT_OBJC_MSGSEND = YES;
+				ENABLE_TESTABILITY = YES;
+				GCC_C_LANGUAGE_STANDARD = gnu11;
+				GCC_DYNAMIC_NO_PIC = NO;
+				GCC_NO_COMMON_BLOCKS = YES;
+				GCC_OPTIMIZATION_LEVEL = 0;
+				GCC_PREPROCESSOR_DEFINITIONS = (
+					"$(inherited)",
+					"DEBUG=1",
+				);
+				GCC_WARN_64_TO_32_BIT_CONVERSION = YES;
+				GCC_WARN_ABOUT_RETURN_TYPE = YES_ERROR;
+				GCC_WARN_UNDECLARED_SELECTOR = YES;
+				GCC_WARN_UNINITIALIZED_AUTOS = YES_AGGRESSIVE;
+				GCC_WARN_UNUSED_FUNCTION = YES;
+				GCC_WARN_UNUSED_VARIABLE = YES;
+				IPHONEOS_DEPLOYMENT_TARGET = 26.0;
+				MTL_ENABLE_DEBUG_INFO = INCLUDE_SOURCE;
+				MTL_FAST_MATH = YES;
+				ONLY_ACTIVE_ARCH = YES;
+				PRODUCT_NAME = "$(TARGET_NAME)";
+				SDKROOT = iphoneos;
+				SWIFT_ACTIVE_COMPILATION_CONDITIONS = DEBUG;
+				SWIFT_DEFAULT_ACTOR_ISOLATION = MainActor;
+				SWIFT_OPTIMIZATION_LEVEL = "-Onone";
+				SWIFT_VERSION = 6.0;
+			};
+			name = Debug;
+		};
+		DC1BED6EACEF0BACE66DE668 /* Debug */ = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				ASSETCATALOG_COMPILER_APPICON_NAME = AppIcon;
+				ASSETCATALOG_COMPILER_GLOBAL_ACCENT_COLOR_NAME = AccentColor;
+				CODE_SIGN_IDENTITY = "iPhone Developer";
+				CODE_SIGN_STYLE = Automatic;
+				CURRENT_PROJECT_VERSION = 1;
+				GENERATE_INFOPLIST_FILE = YES;
+				INFOPLIST_KEY_CFBundleDisplayName = "Bíblia Quiz";
+				INFOPLIST_KEY_ITSAppUsesNonExemptEncryption = NO;
+				INFOPLIST_KEY_LSApplicationCategoryType = "public.app-category.trivia-games";
+				INFOPLIST_KEY_UIApplicationSceneManifest_Generation = YES;
+				INFOPLIST_KEY_UILaunchScreen_Generation = YES;
+				INFOPLIST_KEY_UISupportedInterfaceOrientations = UIInterfaceOrientationPortrait;
+				LD_RUNPATH_SEARCH_PATHS = (
+					"$(inherited)",
+					"@executable_path/Frameworks",
+				);
+				MARKETING_VERSION = 1.0.0;
+				PRODUCT_BUNDLE_IDENTIFIER = com.felipefranca.bibliaquiz;
+				SDKROOT = iphoneos;
+				TARGETED_DEVICE_FAMILY = 1;
+			};
+			name = Debug;
+		};
+/* End XCBuildConfiguration section */
+
+/* Begin XCConfigurationList section */
+		646FEEE5BDD039AA9E880B87 /* Build configuration list for PBXNativeTarget "BibliaQuiz" */ = {
+			isa = XCConfigurationList;
+			buildConfigurations = (
+				DC1BED6EACEF0BACE66DE668 /* Debug */,
+				3ED93B8D16E423994136283B /* Release */,
+			);
+			defaultConfigurationIsVisible = 0;
+			defaultConfigurationName = Debug;
+		};
+		D4CF4358B8A5BFD9513A1AB6 /* Build configuration list for PBXProject "BibliaQuiz" */ = {
+			isa = XCConfigurationList;
+			buildConfigurations = (
+				A45DF2C3BD2CD5E89022D845 /* Debug */,
+				253A450A0E350A23AB8E0BA5 /* Release */,
+			);
+			defaultConfigurationIsVisible = 0;
+			defaultConfigurationName = Debug;
+		};
+/* End XCConfigurationList section */
+
+/* Begin XCLocalSwiftPackageReference section */
+		A226AC35A9158757E531B49F /* XCLocalSwiftPackageReference "QuizCore" */ = {
+			isa = XCLocalSwiftPackageReference;
+			relativePath = QuizCore;
+		};
+/* End XCLocalSwiftPackageReference section */
+
+/* Begin XCSwiftPackageProductDependency section */
+		7C980472A74E67CF7348D116 /* QuizCore */ = {
+			isa = XCSwiftPackageProductDependency;
+			productName = QuizCore;
+		};
+/* End XCSwiftPackageProductDependency section */
+	};
+	rootObject = BEEAC6D18D1699BD10363B45 /* Project object */;
+}
