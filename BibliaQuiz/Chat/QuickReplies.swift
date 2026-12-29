@@ -6,24 +6,21 @@ struct QuickReplies: View {
     @Environment(AppModel.self) private var model
 
     var body: some View {
-        ZStack {
-            if !model.suggestions.isEmpty {
-                GlassEffectContainer(spacing: 8) {
-                    ScrollView(.horizontal) {
-                        HStack(spacing: 8) {
-                            ForEach(model.suggestions) { SuggestionButton(suggestion: $0) }
-                        }
-                        .padding(.horizontal, 16)
+        if !model.suggestions.isEmpty {
+            GlassEffectContainer(spacing: 8) {
+                ScrollView(.horizontal) {
+                    HStack(spacing: 8) {
+                        ForEach(model.suggestions) { SuggestionButton(suggestion: $0) }
                     }
-                    .scrollIndicators(.hidden)
-                    .scrollClipDisabled()
+                    .padding(.horizontal, 16)
                 }
-                .transition(.opacity)
+                .scrollIndicators(.hidden)
+                .scrollClipDisabled()
             }
+            .padding(.vertical, 8)
+            .transition(.opacity.combined(with: .move(edge: .bottom)))
+            .animation(.smooth(duration: 0.25), value: model.suggestions)
         }
-        .frame(maxWidth: .infinity, minHeight: 44)
-        .padding(.vertical, 8)
-        .animation(.smooth(duration: 0.25), value: model.suggestions)
     }
 }
 
@@ -51,8 +48,8 @@ struct SuggestionButton: View {
     private var button: some View {
         Button { model.perform(suggestion.action, title: suggestion.title) } label: {
             Label(suggestion.title, systemImage: suggestion.symbol)
-                .fontWeight(.medium)
-                .padding(.horizontal, 16)
+                .font(.subheadline.weight(.medium))
+                .padding(.horizontal, 15)
                 .frame(minHeight: 44)
                 .contentShape(.capsule)
         }

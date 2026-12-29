@@ -1,24 +1,108 @@
 import QuizCore
 import SwiftUI
 
+/// Superfície padrão de cartão usada em todo o app para manter unidade visual no claro e no escuro.
+struct SurfaceCard<Content: View>: View {
+    @Environment(\.colorScheme) private var colorScheme
+    var radius: CGFloat = 20
+    var padding: CGFloat = 16
+    @ViewBuilder var content: () -> Content
+
+    var body: some View {
+        content()
+            .padding(padding)
+            .background(Color(.panel), in: .rect(cornerRadius: radius, style: .continuous))
+            .overlay {
+                RoundedRectangle(cornerRadius: radius, style: .continuous)
+                    .strokeBorder(
+                        colorScheme == .dark ? Color.white.opacity(0.08) : Color(.ink).opacity(0.06),
+                        lineWidth: 1
+                    )
+            }
+    }
+}
+
+struct SectionHeading: View {
+    let title: String
+    var detail: String?
+
+    var body: some View {
+        HStack(alignment: .firstTextBaseline) {
+            Text(title)
+                .font(.footnote.weight(.semibold))
+                .textCase(.uppercase)
+                .tracking(0.6)
+                .foregroundStyle(Color(.inkSoft))
+            Spacer()
+            if let detail {
+                Text(detail)
+                    .font(.footnote.weight(.medium))
+                    .monospacedDigit()
+                    .foregroundStyle(Color(.inkSoft))
+            }
+        }
+        .padding(.horizontal, 4)
+    }
+}
+
 struct LevelBar: View {
     let progress: PlayerProgress
 
     var body: some View {
         VStack(alignment: .leading, spacing: 8) {
-            HStack {
-                Text("Nível \(progress.level)").fontWeight(.semibold)
+            HStack(alignment: .firstTextBaseline) {
+                Text("Nível \(progress.level)")
+                    .font(.subheadline.weight(.semibold))
                 Spacer()
-                Text("\(progress.xpInLevel) de \(PlayerProgress.xpPerLevel) XP")
+                Text("\(progress.xpInLevel) / \(PlayerProgress.xpPerLevel) XP")
+                    .font(.footnote.weight(.medium))
                     .monospacedDigit()
                     .foregroundStyle(Color(.inkSoft))
             }
-            .font(.subheadline)
-            ProgressView(value: progress.levelFraction)
+            GeometryReader { geo in
+                ZStack(alignment: .leading) {
+                    Capsule().fill(.tint.opacity(0.16))
+                    Capsule()
+                        .fill(.tint)
+                        .frame(width: max(progress.levelFraction > 0 ? 8 : 0, geo.size.width * progress.levelFraction))
+                        .animation(.smooth(duration: 0.35), value: progress.levelFraction)
+                }
+            }
+            .frame(height: 8)
         }
         .foregroundStyle(Color(.ink))
         .accessibilityElement(children: .ignore)
         .accessibilityLabel("Nível \(progress.level), \(progress.xpInLevel) de \(PlayerProgress.xpPerLevel) XP")
+    }
+}
+
+struct StatTile: View {
+    let symbol: String
+    let value: String
+    let label: String
+    var tint: Color?
+
+    var body: some View {
+        VStack(alignment: .leading, spacing: 6) {
+            HStack(spacing: 6) {
+                Image(systemName: symbol)
+                    .font(.subheadline.weight(.semibold))
+                    .foregroundStyle(tint.map { AnyShapeStyle($0) } ?? AnyShapeStyle(.tint))
+                Text(value)
+                    .font(.title3.weight(.bold))
+                    .monospacedDigit()
+                    .foregroundStyle(Color(.ink))
+            }
+            Text(label)
+                .font(.caption)
+                .foregroundStyle(Color(.inkSoft))
+                .lineLimit(1)
+        }
+        .frame(maxWidth: .infinity, alignment: .leading)
+        .padding(.horizontal, 14)
+        .padding(.vertical, 12)
+        .background(Color(.page).opacity(0.75), in: .rect(cornerRadius: 14, style: .continuous))
+        .accessibilityElement(children: .combine)
     }
 }
 

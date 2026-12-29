@@ -24,7 +24,6 @@
 		AFA417CCF0D212D453E441B1 /* SettingsScreen.swift in Sources */ = {isa = PBXBuildFile; fileRef = 24C5F51E819E890B6A6678D3 /* SettingsScreen.swift */; };
 		B172F4E37F9E1E5688ADFB78 /* ChatScreen.swift in Sources */ = {isa = PBXBuildFile; fileRef = 309A8A583038AC9FBD7D1275 /* ChatScreen.swift */; };
 		B6273C8E233D2F6A8E64D54F /* BibliaQuizApp.swift in Sources */ = {isa = PBXBuildFile; fileRef = FC0C0BACF7DFF2D42B5805AE /* BibliaQuizApp.swift */; };
-		B7BA62ED201234C52489E7EE /* FlowLayout.swift in Sources */ = {isa = PBXBuildFile; fileRef = 94C1DFEEAFF0DF149F682758 /* FlowLayout.swift */; };
 		C1E6190814049BB7E390320B /* RootView.swift in Sources */ = {isa = PBXBuildFile; fileRef = E1AA83C153B7833281B73A89 /* RootView.swift */; };
 		D3E6039D39B8688A4AADE26E /* HistoryScreen.swift in Sources */ = {isa = PBXBuildFile; fileRef = C305B3316260FCDE0343DD21 /* HistoryScreen.swift */; };
 /* End PBXBuildFile section */
@@ -41,7 +40,6 @@
 		72AC688CD185AD9BAF965900 /* Preferences.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = Preferences.swift; sourceTree = "<group>"; };
 		8F6F5EAFAC53CEE88967B9A5 /* AchievementsScreen.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = AchievementsScreen.swift; sourceTree = "<group>"; };
 		936AFBC4CC63B78DA68C2673 /* Emblem.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = Emblem.swift; sourceTree = "<group>"; };
-		94C1DFEEAFF0DF149F682758 /* FlowLayout.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = FlowLayout.swift; sourceTree = "<group>"; };
 		9A984D28FF5E841EE6D3724B /* MessageRow.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = MessageRow.swift; sourceTree = "<group>"; };
 		A970E5DA4319E894CD12E0E3 /* AppModel.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = AppModel.swift; sourceTree = "<group>"; };
 		ADADBAA3655715B86EFC44B3 /* levelup.wav */ = {isa = PBXFileReference; lastKnownFileType = audio.wav; path = levelup.wav; sourceTree = "<group>"; };
@@ -103,7 +101,6 @@
 			isa = PBXGroup;
 			children = (
 				309A8A583038AC9FBD7D1275 /* ChatScreen.swift */,
-				94C1DFEEAFF0DF149F682758 /* FlowLayout.swift */,
 				9A984D28FF5E841EE6D3724B /* MessageRow.swift */,
 				54BF0D54D6DC99D9C5FE8B48 /* QuickReplies.swift */,
 			);
@@ -249,7 +246,6 @@
 				B6273C8E233D2F6A8E64D54F /* BibliaQuizApp.swift in Sources */,
 				B172F4E37F9E1E5688ADFB78 /* ChatScreen.swift in Sources */,
 				4D87937A20609D3A88EA6187 /* Emblem.swift in Sources */,
-				B7BA62ED201234C52489E7EE /* FlowLayout.swift in Sources */,
 				D3E6039D39B8688A4AADE26E /* HistoryScreen.swift in Sources */,
 				4DB186FA4FB460E622A1796A /* MessageRow.swift in Sources */,
 				8C960C2F1C1E6F8B30D77414 /* Preferences.swift in Sources */,

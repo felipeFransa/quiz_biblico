@@ -6,6 +6,8 @@ enum Preference {
     static let sounds = "sounds"
     static let haptics = "haptics"
     static let readerSize = "readerSize"
+    static let lastBibleBook = "lastBibleBook"
+    static let lastBibleChapter = "lastBibleChapter"
 
     static func isOn(_ key: String) -> Bool {
         UserDefaults.standard.object(forKey: key) as? Bool ?? true

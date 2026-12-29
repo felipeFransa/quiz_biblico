@@ -42,6 +42,11 @@ struct ChatScreen: View {
             Welcome()
         } else {
             messages
+                .safeAreaInset(edge: .top, spacing: 0) {
+                    if let quiz = model.chat.quiz, quiz.isActive {
+                        QuizProgressBar(current: quiz.index + 1, total: quiz.questions.count)
+                    }
+                }
                 .safeAreaBar(edge: .bottom) { QuickReplies() }
         }
     }
@@ -62,14 +67,19 @@ struct ChatScreen: View {
                         }
                     }
                     if model.isThinking {
-                        Emblem(size: 24, isActive: true)
-                            .accessibilityLabel("Preparando resposta")
-                            .accessibilityHidden(false)
+                        HStack(spacing: 10) {
+                            Emblem(size: 24, isActive: true)
+                            Text("Pensando…")
+                                .font(.subheadline)
+                                .foregroundStyle(Color(.inkSoft))
+                        }
+                        .accessibilityElement(children: .ignore)
+                        .accessibilityLabel("Preparando resposta")
                     }
                 }
                 .frame(maxWidth: .infinity, alignment: .leading)
                 .padding(.horizontal, 16)
-                .padding(.vertical, 12)
+                .padding(.vertical, 14)
                 .id(Self.contentID)
             }
             .defaultScrollAnchor(.top, for: .alignment)
@@ -147,6 +157,7 @@ struct ChatScreen: View {
                 Button { model.tab = .achievements } label: {
                     Text("\(Text(Image(systemName: "flame.fill")).foregroundStyle(Color(.ember))) \(streak)")
                         .font(.subheadline.weight(.semibold))
+                        .monospacedDigit()
                         .foregroundStyle(Color(.ink))
                 }
                 .accessibilityLabel(streak == 1 ? "1 dia seguido" : "\(streak) dias seguidos")
@@ -160,33 +171,266 @@ struct ChatScreen: View {
     }
 }
 
+private struct QuizProgressBar: View {
+    let current: Int
+    let total: Int
+
+    var body: some View {
+        HStack(spacing: 4) {
+            ForEach(1...max(total, 1), id: \.self) { step in
+                Capsule()
+                    .fill(step <= current ? AnyShapeStyle(.tint) : AnyShapeStyle(.tint.opacity(0.16)))
+                    .frame(height: 3.5)
+                    .animation(.smooth(duration: 0.3), value: current)
+            }
+        }
+        .padding(.horizontal, 16)
+        .padding(.top, 6)
+        .padding(.bottom, 10)
+        .background(Color(.page).opacity(0.94))
+        .accessibilityHidden(true)
+    }
+}
+
 private struct Welcome: View {
     @Environment(AppModel.self) private var model
+    @Environment(\.colorScheme) private var colorScheme
+
+    private var activeMatch: Conversation? {
+        model.history.first { $0.quiz?.isActive == true }
+    }
+
+    private var dailyPassage: Passage? {
+        model.engine?.verseOfDay(on: .now)
+    }
 
     var body: some View {
         ScrollView {
             VStack(alignment: .leading, spacing: 20) {
-                Emblem(size: 72, isActive: model.engine == nil)
-                VStack(alignment: .leading, spacing: 6) {
-                    Text(greeting)
-                        .font(.largeTitle.weight(.semibold))
-                    Text("O que você quer descobrir na Bíblia hoje?")
-                        .font(.title3)
-                        .foregroundStyle(Color(.inkSoft))
+                hero
+                primaryAction
+                secondaryActions
+                if let passage = dailyPassage {
+                    dailyVerseCard(passage)
                 }
-                GlassEffectContainer(spacing: 10) {
-                    VStack(alignment: .leading, spacing: 10) {
-                        ForEach(model.suggestions) { SuggestionButton(suggestion: $0) }
-                    }
-                }
-                .padding(.top, 12)
             }
             .foregroundStyle(Color(.ink))
             .frame(maxWidth: .infinity, alignment: .leading)
-            .padding(.horizontal, 24)
-            .padding(.top, 72)
+            .padding(.horizontal, 20)
+            .padding(.top, 20)
+            .padding(.bottom, 28)
         }
         .scrollBounceBehavior(.basedOnSize)
+    }
+
+    private var hero: some View {
+        VStack(alignment: .leading, spacing: 14) {
+            HStack(alignment: .center, spacing: 14) {
+                ZStack {
+                    Circle()
+                        .fill(.tint.opacity(colorScheme == .dark ? 0.18 : 0.1))
+                        .frame(width: 68, height: 68)
+                    Emblem(size: 46, isActive: model.engine == nil)
+                }
+                Spacer()
+                levelPill
+            }
+            VStack(alignment: .leading, spacing: 4) {
+                Text(greeting)
+                    .font(.largeTitle.weight(.bold))
+                Text("O que você quer descobrir na Bíblia hoje?")
+                    .font(.body)
+                    .foregroundStyle(Color(.inkSoft))
+            }
+        }
+    }
+
+    private var levelPill: some View {
+        let progress = model.player.progress
+        return Button { model.tab = .achievements } label: {
+            HStack(spacing: 6) {
+                Image(systemName: "sparkles")
+                    .font(.caption.weight(.semibold))
+                    .foregroundStyle(.tint)
+                Text("Nível \(progress.level)")
+                    .font(.subheadline.weight(.semibold))
+                    .foregroundStyle(Color(.ink))
+                Text("• \(progress.xp) XP")
+                    .font(.caption.weight(.medium))
+                    .monospacedDigit()
+                    .foregroundStyle(Color(.inkSoft))
+            }
+            .padding(.horizontal, 12)
+            .padding(.vertical, 8)
+            .background(Color(.panel), in: .capsule)
+            .overlay {
+                Capsule().strokeBorder(
+                    colorScheme == .dark ? Color.white.opacity(0.08) : Color(.ink).opacity(0.06),
+                    lineWidth: 1
+                )
+            }
+        }
+        .buttonStyle(.plain)
+        .accessibilityLabel("Nível \(progress.level), \(progress.xp) XP")
+        .accessibilityHint("Abre suas conquistas")
+    }
+
+    private var primaryAction: some View {
+        Button {
+            model.perform(.playMixed, title: Suggestion.play.title)
+        } label: {
+            HStack(spacing: 14) {
+                ZStack {
+                    Circle()
+                        .fill((colorScheme == .dark ? Color(.page) : Color.white).opacity(0.2))
+                        .frame(width: 44, height: 44)
+                    Image(systemName: "play.fill")
+                        .font(.body.weight(.semibold))
+                }
+                VStack(alignment: .leading, spacing: 2) {
+                    Text("Jogar agora")
+                        .font(.headline)
+                    Text("10 perguntas • Todos os temas")
+                        .font(.subheadline)
+                        .opacity(0.84)
+                }
+                Spacer()
+                Image(systemName: "arrow.right")
+                    .font(.body.weight(.semibold))
+            }
+            .foregroundStyle(colorScheme == .dark ? Color(.page) : .white)
+            .padding(.horizontal, 18)
+            .padding(.vertical, 16)
+            .background(.tint, in: .rect(cornerRadius: 22, style: .continuous))
+            .contentShape(.rect(cornerRadius: 22, style: .continuous))
+        }
+        .buttonStyle(.plain)
+        .disabled(model.engine == nil)
+        .accessibilityLabel("Jogar agora")
+        .accessibilityHint("Inicia uma partida com 10 perguntas de todos os temas")
+    }
+
+    private var secondaryActions: some View {
+        HStack(spacing: 12) {
+            actionTile(
+                title: "Escolher tema",
+                subtitle: "\(Topic.allCases.count) temas",
+                symbol: "square.grid.2x2"
+            ) {
+                model.perform(.chooseCategory, title: Suggestion.categories.title)
+            }
+            .disabled(model.engine == nil)
+
+            if let match = activeMatch, let quiz = match.quiz {
+                actionTile(
+                    title: "Continuar",
+                    subtitle: "\(match.title) • \(quiz.index + 1)/\(quiz.questions.count)",
+                    symbol: "arrow.uturn.forward",
+                    badgeColor: Color(.ember)
+                ) {
+                    model.open(match)
+                }
+            } else {
+                actionTile(
+                    title: "Ler a Bíblia",
+                    subtitle: "66 livros offline",
+                    symbol: "book.closed"
+                ) {
+                    model.tab = .bible
+                }
+            }
+        }
+    }
+
+    private func actionTile(
+        title: String,
+        subtitle: String,
+        symbol: String,
+        badgeColor: Color? = nil,
+        action: @escaping () -> Void
+    ) -> some View {
+        Button(action: action) {
+            SurfaceCard(radius: 20, padding: 14) {
+                VStack(alignment: .leading, spacing: 12) {
+                    ZStack {
+                        Circle()
+                            .fill((badgeColor.map { AnyShapeStyle($0.opacity(0.14)) }) ?? AnyShapeStyle(.tint.opacity(0.14)))
+                            .frame(width: 36, height: 36)
+                        Image(systemName: symbol)
+                            .font(.subheadline.weight(.semibold))
+                            .foregroundStyle(badgeColor.map { AnyShapeStyle($0) } ?? AnyShapeStyle(.tint))
+                    }
+                    VStack(alignment: .leading, spacing: 2) {
+                        Text(title)
+                            .font(.subheadline.weight(.semibold))
+                            .foregroundStyle(Color(.ink))
+                            .lineLimit(1)
+                        Text(subtitle)
+                            .font(.caption)
+                            .foregroundStyle(Color(.inkSoft))
+                            .lineLimit(1)
+                    }
+                }
+                .frame(maxWidth: .infinity, alignment: .leading)
+            }
+            .contentShape(.rect(cornerRadius: 20, style: .continuous))
+        }
+        .buttonStyle(.plain)
+        .accessibilityLabel(title)
+        .accessibilityHint(subtitle)
+    }
+
+    private func dailyVerseCard(_ passage: Passage) -> some View {
+        let verseText = passage.verses.map(\.text).joined(separator: " ")
+        return SurfaceCard(radius: 22, padding: 18) {
+            VStack(alignment: .leading, spacing: 12) {
+                HStack {
+                    Label("Versículo do dia", systemImage: "sun.max.fill")
+                        .font(.caption.weight(.semibold))
+                        .textCase(.uppercase)
+                        .tracking(0.5)
+                        .foregroundStyle(Color(.ember))
+                    Spacer()
+                    ShareLink(item: "“\(verseText)” — \(passage.title)") {
+                        Image(systemName: "square.and.arrow.up")
+                            .font(.subheadline)
+                            .foregroundStyle(Color(.inkSoft))
+                            .frame(width: 32, height: 32)
+                            .contentShape(.rect)
+                    }
+                    .buttonStyle(.plain)
+                    .accessibilityLabel("Compartilhar versículo do dia")
+                }
+
+                Text(verseText)
+                    .font(.system(.body, design: .serif))
+                    .lineSpacing(5)
+                    .foregroundStyle(Color(.ink))
+                    .fixedSize(horizontal: false, vertical: true)
+                    .padding(.leading, 12)
+                    .overlay(alignment: .leading) {
+                        Capsule().fill(.tint).frame(width: 3)
+                    }
+
+                Button { model.sheet = .chapter(passage.reference) } label: {
+                    HStack(spacing: 4) {
+                        Text(passage.title)
+                            .fontWeight(.semibold)
+                        Text("• Ler capítulo")
+                            .foregroundStyle(Color(.inkSoft))
+                        Spacer()
+                        Image(systemName: "chevron.right")
+                            .font(.caption.weight(.bold))
+                    }
+                    .font(.subheadline)
+                    .foregroundStyle(.tint)
+                    .padding(.top, 2)
+                    .contentShape(.rect)
+                }
+                .buttonStyle(.plain)
+                .accessibilityLabel("Ler \(passage.title) na Bíblia")
+            }
+        }
     }
 
     private var greeting: String {

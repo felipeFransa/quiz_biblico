@@ -77,7 +77,13 @@ public struct ChatEngine: Sendable {
 
     public func suggestions(for chat: Conversation) -> [Suggestion] {
         guard let quiz = chat.quiz, !chat.isEmpty else {
-            return [.play, .categories, .verse]
+            var items: [Suggestion] = [.play, .categories, .verse]
+            if case .categories = chat.messages.last?.content {
+                items.removeAll { $0.action == .chooseCategory }
+            } else if case .passage = chat.messages.last?.content {
+                items.removeAll { $0.action == .verseOfDay }
+            }
+            return items
         }
         switch quiz.phase {
         case .awaitingAnswer:
@@ -94,10 +100,16 @@ public struct ChatEngine: Sendable {
             }
             return items
         case .finished, .ended:
-            return [
+            var items = [
                 Suggestion(title: "Jogar de novo", symbol: "arrow.counterclockwise", action: .playAgain),
                 .categories, .verse, .progress,
             ]
+            if case .passage = chat.messages.last?.content {
+                items.removeAll { $0.action == .verseOfDay }
+            } else if case .progress = chat.messages.last?.content {
+                items.removeAll { $0.action == .progress }
+            }
+            return items
         }
     }
 

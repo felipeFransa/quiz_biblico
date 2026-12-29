@@ -325,6 +325,16 @@ private func openCard(_ chat: Conversation) throws -> QuestionCard {
         #expect(chat.shouldSave)
     }
 
+    @Test func suggestionsAvoidRepeatingCurrentScreen() {
+        var chat = Conversation(), player = Player()
+        engine.perform(.chooseCategory, title: "Escolher tema", in: &chat, player: &player)
+        #expect(!engine.suggestions(for: chat).contains { $0.action == .chooseCategory })
+
+        var verseChat = Conversation()
+        engine.perform(.verseOfDay, title: "Versículo do dia", in: &verseChat, player: &player)
+        #expect(!engine.suggestions(for: verseChat).contains { $0.action == .verseOfDay })
+    }
+
     @Test func lastOptionStaysInPlace() throws {
         let bank = QuestionBank(questions: [question(["X", "Y", "Z", "Todas as alternativas estão corretas"], keepsLast: true)])
         for _ in 0..<30 {
