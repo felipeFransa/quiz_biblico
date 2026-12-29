@@ -134,8 +134,15 @@ struct ChatScreen: View {
 
     @ToolbarContentBuilder
     private var toolbar: some ToolbarContent {
-        ToolbarItem(placement: .topBarLeading) {
-            Button("Partidas", systemImage: "clock.arrow.circlepath") { model.sheet = .history }
+        if model.chat.isEmpty {
+            ToolbarItem(placement: .topBarLeading) {
+                Button("Partidas", systemImage: "clock.arrow.circlepath") { model.sheet = .history }
+            }
+        } else {
+            ToolbarItem(placement: .topBarLeading) {
+                Button("Início", systemImage: "chevron.left") { model.startNewChat() }
+                    .accessibilityHint("Volta para a tela inicial")
+            }
         }
         ToolbarItem(placement: .principal) {
             VStack(spacing: 1) {
@@ -165,7 +172,7 @@ struct ChatScreen: View {
             }
         } else {
             ToolbarItem(placement: .topBarTrailing) {
-                Button("Nova conversa", systemImage: "square.and.pencil") { model.startNewChat() }
+                Button("Partidas", systemImage: "clock.arrow.circlepath") { model.sheet = .history }
             }
         }
     }

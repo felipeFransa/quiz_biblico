@@ -4,9 +4,21 @@ import SwiftUI
 struct RootView: View {
     @Environment(AppModel.self) private var model
 
+    private var tabSelection: Binding<AppTab> {
+        Binding(
+            get: { model.tab },
+            set: { newTab in
+                if newTab == .play, model.tab == .play, !model.chat.isEmpty {
+                    model.startNewChat()
+                }
+                model.tab = newTab
+            }
+        )
+    }
+
     var body: some View {
         @Bindable var model = model
-        TabView(selection: $model.tab) {
+        TabView(selection: tabSelection) {
             Tab("Jogar", systemImage: "bubble.left.and.text.bubble.right", value: .play) { ChatScreen() }
             Tab("Bíblia", systemImage: "book", value: .bible) { BibleScreen() }
             Tab("Conquistas", systemImage: "trophy", value: .achievements) { AchievementsScreen() }
